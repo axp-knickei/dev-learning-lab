@@ -1,7 +1,7 @@
 # Dev Log: Understanding functools.reduce Accumulators
 
 - **Date:** November 11, 2026
-- **Time:** 14:35 (timezone not specified)
+- **Time:** 14:35 (Asia/Bangkok, UTC+07:00)
 - **Topic:** Functional Programming in Python — `functools.reduce`
 - **Course:** Learn Functional Programming in Python
 - **Chapter:** 2 — First-Class Functions
