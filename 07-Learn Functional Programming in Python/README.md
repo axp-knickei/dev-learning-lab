@@ -13,11 +13,13 @@
 - [Chapter 2: First-Class Functions — L6: Reduce — Personal note on accumulators](chapter-02-first-class-functions/lesson-06-reduce-accumulators.md)
 - TODO: Add the main L6: Reduce lesson note when supplied.
 - [Chapter 2: First-Class Functions — L8: Zip](chapter-02-first-class-functions/lesson-08-zip.md)
+- [Chapter 2: First-Class Functions — Map, Filter, and Reduce Review](chapter-02-first-class-functions/map-filter-and-reduce-review.md)
 
 ## Selected Exercise Links
 
 - TODO: Add the original Boot.dev Filter lesson URL when available.
 - [L8: Zip on Boot.dev](https://www.boot.dev/lessons/8a7821d7-121a-4293-94df-71890ea3ce5b)
+- [Map, Filter, and Reduce Review on Boot.dev](https://www.boot.dev/lessons/b4b98491-e995-40be-921d-6bd73d71c0f2)
 
 ## Takeaways
 
