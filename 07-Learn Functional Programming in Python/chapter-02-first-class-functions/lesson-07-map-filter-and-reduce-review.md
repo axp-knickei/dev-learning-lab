@@ -1,4 +1,4 @@
-# Map, Filter, and Reduce Review
+# Lesson 7: Map, Filter, and Reduce Review
 
 ## 1. Lecture information
 
@@ -7,7 +7,7 @@
 - **Lecture title:** Map, Filter, and Reduce Review
 - **Programming language:** Python 3
 - **Lecture URL:** [Map, Filter, and Reduce Review on Boot.dev](https://www.boot.dev/lessons/b4b98491-e995-40be-921d-6bd73d71c0f2)
-- **Lesson number:** Not supplied.
+- **Lesson number:** 7
 
 ## 2. Lecture overview
 
