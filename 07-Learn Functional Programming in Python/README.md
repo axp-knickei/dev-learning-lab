@@ -14,12 +14,14 @@
 - TODO: Add the main L6: Reduce lesson note when supplied.
 - [Chapter 2: First-Class Functions — L7: Map, Filter, and Reduce Review](chapter-02-first-class-functions/lesson-07-map-filter-and-reduce-review.md)
 - [Chapter 2: First-Class Functions — L8: Zip](chapter-02-first-class-functions/lesson-08-zip.md)
+- [Chapter 2: First-Class Functions — L9: Higher-Order Functions Practice](chapter-02-first-class-functions/lesson-09-higher-order-functions-practice.md)
 
 ## Selected Exercise Links
 
 - TODO: Add the original Boot.dev Filter lesson URL when available.
 - [L7: Map, Filter, and Reduce Review on Boot.dev](https://www.boot.dev/lessons/b4b98491-e995-40be-921d-6bd73d71c0f2)
 - [L8: Zip on Boot.dev](https://www.boot.dev/lessons/8a7821d7-121a-4293-94df-71890ea3ce5b)
+- [L9: Higher-Order Functions Practice on Boot.dev](https://www.boot.dev/lessons/6aa48761-f6bc-4459-8f00-3e9ff6ec2cbb)
 
 ## Takeaways
 
