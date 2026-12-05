@@ -7,6 +7,7 @@
 - **Lesson** — 1, Pure Functions
 - **Programming language** — Python
 - **Original lecture** — [Pure Functions on Boot.dev](https://www.boot.dev/lessons/48e1e0f3-7153-4a56-94e2-711db955b6ca)
+- **Companion note** — [Questions, references, and initial assignment](lesson-01-pure-functions-side-note.md)
 
 ## 2. Lecture overview
 
@@ -39,86 +40,90 @@ The name itself can be anything valid, including `local_value`. After `global lo
 
 ## 5. Code examples and explanations
 
-### Example 1 — Returning a local minimum
+### Example 1 — Returning a local maximum
 
-This example adapts the lecture's maximum search to find a minimum.
+This example follows the lecture's local accumulator. The calls illustrate an all-negative list and an empty list.
 
 ```python
-def find_min(nums: list[int]) -> int | float:
-    smallest: int | float = float("inf")
-    for num in nums:
-        if num < smallest:
-            smallest = num
-    return smallest
+def largest_value(values: list[int]) -> int | float:
+    largest: int | float = float("-inf")
+    for value in values:
+        largest = max(largest, value)
+    return largest
 
 
-print(find_min([12, 4, 19, 2]))
-print(find_min([]))
+print(largest_value([-10, -5, -2]))
+print(largest_value([]))
 ```
 
-1. `smallest` starts at positive infinity so any integer can replace it.
-2. `for num in nums` examines each value. The `if` condition checks whether the current value is smaller than the running minimum.
-3. `smallest = num` updates the local accumulator. `return smallest` gives the caller the result.
-4. The return annotation reflects the two possible result types. A nonempty list yields an `int`, and an empty list yields the original `float` sentinel.
+1. `largest` starts at negative infinity so any integer can replace it.
+2. The loop compares each value with the current maximum using `max()` and updates the local accumulator.
+3. The function returns the maximum integer when the list has values, or the floating-point sentinel when the list is empty.
 
 Expected output.
 
 ```text
-2
-inf
+-2
+-inf
 ```
 
-### Example 2 — Updating a module-level minimum
+### Example 2 — Tracking a module-level maximum
 
 ```python
-global_min: int | float = float("inf")
+recorded_max: int | float = float("-inf")
 
 
-def record_min(nums: list[int]) -> None:
-    global global_min
-    for num in nums:
-        if num < global_min:
-            global_min = num
+def record_highest(values: list[int]) -> None:
+    global recorded_max
+    for value in values:
+        if value > recorded_max:
+            recorded_max = value
 
 
-record_min([12, 4, 19, 2])
-print(global_min)
-record_min([100])
-print(global_min)
+record_highest([4, 12])
+print(recorded_max)
+record_highest([5])
+print(recorded_max)
 ```
 
-1. The module initializes `global_min` once.
-2. `global global_min` makes the name refer to that module-level binding throughout the function.
-3. The loop updates the shared value when it encounters a smaller integer. The function has no explicit return and returns `None`.
-4. After the first call the shared minimum is `2`. The next call compares `100` with the existing `2`, so the shared value stays at `2`.
+1. The module initializes `recorded_max` once. The `global` declaration makes the assignment inside the function update that module-level binding.
+2. The first call records `12`. The next call compares `5` with the stored `12` and leaves it at `12`.
+3. The function returns `None` implicitly. The recorded result is observable through the shared variable.
 
 Expected output.
 
 ```text
-2
-2
+12
+12
 ```
 
-### Example 3 — Reading the conversion test failure
+### Example 3 — Keeping lookup data local
 
-The exercise asks for the conversion function to depend on its parameters and local data while preserving its signature. The supplied failure shows that a request to convert `Proposal.docx` to `pdf` returned `None`.
+This supplementary example uses the same idea as the assignment. The allowed values belong to the function, so callers only need to provide the value to check.
 
-```pycon
->>> "Proposal.docx".split(".")
-['Proposal', 'docx']
->>> "Proposal.docx".split(".")[-1]
-'docx'
+```python
+def is_valid_dna_base(base: str) -> bool:
+    valid_bases = ("A", "T", "C", "G")
+    return base.upper() in valid_bases
+
+
+print(is_valid_dna_base("a"))
+print(is_valid_dna_base("X"))
 ```
 
-1. `split(".")` uses the dot as a separator and leaves it out of the returned strings.
-2. `[-1]` indexes the final item in the list. It belongs to the list lookup, separate from the call to `split()`.
-3. In the supplied function, the resulting `"docx"` is checked against shared extension and conversion rules. If a check fails, the function reaches `return None`. [Python documentation for `str.split()`](https://docs.python.org/3/library/stdtypes.html#str.split)
+1. `valid_bases` is a local tuple containing the four standard DNA bases.
+2. `base.upper()` normalizes the input, and `in` checks whether the result matches one of the allowed values.
+
+Expected output.
 
 ```text
-AssertionError: assert None == 'Proposal.pdf'
+True
+False
 ```
 
-An `assert` statement checks a condition and raises `AssertionError` when the condition is false. Here, `None` was the actual return value and `'Proposal.pdf'` was the expected value. Boots suggested that the test changed the shared conversion rules before calling the function. That explanation is consistent with the code. The failure output alone establishes the mismatch, and the test source would be needed to confirm any specific change.
+### Assignment focus — File conversion rules
+
+The starter function reads its allowed extensions and conversions from module-level collections. Other code can change those collections, so the same filename and target format can produce a different result. The exercise asks you to remove that dependency while keeping the existing function signature. [Initial assignment and test output](lesson-01-pure-functions-side-note.md#assignment--initial-state)
 
 ## 6. Common mistakes and misconceptions
 
