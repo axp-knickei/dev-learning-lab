@@ -15,6 +15,7 @@
 - [Chapter 2: First-Class Functions — L7: Map, Filter, and Reduce Review](chapter-02-first-class-functions/lesson-07-map-filter-and-reduce-review.md)
 - [Chapter 2: First-Class Functions — L8: Zip](chapter-02-first-class-functions/lesson-08-zip.md)
 - [Chapter 2: First-Class Functions — L9: Higher-Order Functions Practice](chapter-02-first-class-functions/lesson-09-higher-order-functions-practice.md)
+- [Chapter 3: Pure Functions — L1: Pure Functions](chapter-03-pure-functions/lesson-01-pure-functions.md)
 
 ## Selected Exercise Links
 
@@ -22,6 +23,7 @@
 - [L7: Map, Filter, and Reduce Review on Boot.dev](https://www.boot.dev/lessons/b4b98491-e995-40be-921d-6bd73d71c0f2)
 - [L8: Zip on Boot.dev](https://www.boot.dev/lessons/8a7821d7-121a-4293-94df-71890ea3ce5b)
 - [L9: Higher-Order Functions Practice on Boot.dev](https://www.boot.dev/lessons/6aa48761-f6bc-4459-8f00-3e9ff6ec2cbb)
+- [L1: Pure Functions on Boot.dev](https://www.boot.dev/lessons/48e1e0f3-7153-4a56-94e2-711db955b6ca)
 
 ## Takeaways
 
