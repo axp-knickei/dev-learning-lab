@@ -16,7 +16,8 @@
 - [Chapter 2: First-Class Functions — L8: Zip](chapter-02-first-class-functions/lesson-08-zip.md)
 - [Chapter 2: First-Class Functions — L9: Higher-Order Functions Practice](chapter-02-first-class-functions/lesson-09-higher-order-functions-practice.md)
 - [Chapter 3: Pure Functions — L1: Pure Functions](chapter-03-pure-functions/lesson-01-pure-functions.md)
-- [Chapter 3: Pure Functions — Pure Function Review](chapter-03-pure-functions/lesson-pure-function-review.md)
+- [Chapter 3: Pure Functions — L2: Pure Function Review](chapter-03-pure-functions/lesson-02-pure-function-review.md)
+- [Chapter 3: Pure Functions — L3: Reference vs. Value](chapter-03-pure-functions/lesson-03-reference-vs-value.md)
 
 ## Selected Exercise Links
 
@@ -25,6 +26,8 @@
 - [L8: Zip on Boot.dev](https://www.boot.dev/lessons/8a7821d7-121a-4293-94df-71890ea3ce5b)
 - [L9: Higher-Order Functions Practice on Boot.dev](https://www.boot.dev/lessons/6aa48761-f6bc-4459-8f00-3e9ff6ec2cbb)
 - [L1: Pure Functions on Boot.dev](https://www.boot.dev/lessons/48e1e0f3-7153-4a56-94e2-711db955b6ca)
+
+- [L3: Reference vs. Value on Boot.dev](https://www.boot.dev/lessons/42e8c3ce-7d93-4b9e-a216-d3116438d15d)
 
 ## Takeaways
 

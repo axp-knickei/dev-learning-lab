@@ -4,9 +4,9 @@
 
 - **Course** — Learn Functional Programming in Python
 - **Chapter** — 3, Pure Functions
-- **Lesson** — Pure Function Review
+- **Lesson** — 2, Pure Function Review
 - **Programming language** — Python
-- **Companion note** — [Draft review and learning notes](lesson-pure-function-review-side-note.md)
+- **Companion note** — [Draft review and learning notes](lesson-02-pure-function-review-side-note.md)
 
 ## 2. Lecture overview
 

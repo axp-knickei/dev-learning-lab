@@ -1,6 +1,6 @@
 # Pure Function Review — Side Note
 
-Companion to [Pure Function Review](lesson-pure-function-review.md). This note preserves the review feedback from the supplied draft and the distinctions it helped clarify.
+Companion to [Pure Function Review](lesson-02-pure-function-review.md). This note preserves the review feedback from the supplied draft and the distinctions it helped clarify.
 
 ## Draft review
 
