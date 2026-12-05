@@ -16,6 +16,7 @@
 - [Chapter 2: First-Class Functions — L8: Zip](chapter-02-first-class-functions/lesson-08-zip.md)
 - [Chapter 2: First-Class Functions — L9: Higher-Order Functions Practice](chapter-02-first-class-functions/lesson-09-higher-order-functions-practice.md)
 - [Chapter 3: Pure Functions — L1: Pure Functions](chapter-03-pure-functions/lesson-01-pure-functions.md)
+- [Chapter 3: Pure Functions — Pure Function Review](chapter-03-pure-functions/lesson-pure-function-review.md)
 
 ## Selected Exercise Links
 
